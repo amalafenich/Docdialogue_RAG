@@ -32,7 +32,7 @@ ollama pull qwen2.5:3b
 
 ## Utilisation
 
-1. **Notebook** : ouvrir `notebooks/rag_pdf_complet.ipynb` et exécuter les cellules dans l'ordre (il régénère `src/` et `app/`).
+1. **Notebook** : ouvrir `notebooks/rag_pdf_complet_documente.ipynb` et exécuter les cellules dans l'ordre (il régénère `src/` et `app/`).
 2. **Application** (depuis ce dossier, Ollama ouvert) :
 
 ```
