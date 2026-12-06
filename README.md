@@ -1,6 +1,6 @@
 # Chatbot PDF avec RAG
 
-Posez des questions à vos PDF (et pages web) : le texte, les **tableaux** et les **liens** sont extraits, indexés, puis un modèle local (Ollama) répond avec ses sources. Les discussions et les documents traités sont **sauvegardés** (comme ChatGPT ou Claude).
+Posez des questions à vos PDF (et pages web) : **le texte**, les **tableaux** et les **liens** sont extraits, indexés, puis un modèle local (Ollama) répond avec ses sources.
 
 ## Structure
 
