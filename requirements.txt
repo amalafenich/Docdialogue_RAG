@@ -1,0 +1,9 @@
+docling
+pymupdf
+pandas
+openpyxl
+sentence-transformers
+chromadb
+ollama
+streamlit>=1.43
+numpy<2
