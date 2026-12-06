@@ -2,6 +2,11 @@
 
 Posez des questions à vos PDF (et pages web) : **le texte**, les **tableaux** et les **liens** sont extraits, indexés, puis un modèle local (Ollama) répond avec ses sources.
 
+
+## Fonctionnement
+
+![Schéma du fonctionnement de DocDialogue](docs/schema_rag.svg)
+
 ## Structure
 
 ```
